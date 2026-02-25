@@ -1,0 +1,9 @@
+<html>
+    <head>
+        <body style="background-color:brown;">
+            <h1 style="font-family: 'Courier New', Courier, monospace; color:goldenrod; text-align: center;">
+                this is a demo for inline css
+            </h1>
+        </body>
+    </head>
+</html>
